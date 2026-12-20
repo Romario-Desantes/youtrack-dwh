@@ -1,0 +1,235 @@
+{
+  "baseline": {
+    "accuracy": 0.29966983880365117,
+    "balanced_accuracy": 0.25,
+    "macro_f1": 0.11528690974297669,
+    "within_one_class": 0.5366090503010293
+  },
+  "logreg": {
+    "accuracy": 0.34899980578753154,
+    "balanced_accuracy": 0.3468512552591522,
+    "macro_f1": 0.337028493652239,
+    "within_one_class": 0.6896484754321227
+  },
+  "lightgbm": {
+    "accuracy": 0.3416197319867936,
+    "balanced_accuracy": 0.349319454792587,
+    "macro_f1": 0.33303970601901184,
+    "within_one_class": 0.6884832006214799,
+    "per_class_f1": [
+      0.4299634591961023,
+      0.28751123090745734,
+      0.24825891028267102,
+      0.3664252236898168
+    ],
+    "run_id": "d7e4cf14eaa9438dac7c811ffbdfe12a",
+    "model_version": 4
+  },
+  "shap_global": {
+    "main_subsystem": 0.1043,
+    "issue_type": 0.0925,
+    "severity": 0.0836,
+    "reporter_fix_share": 0.0733,
+    "description_len": 0.0368,
+    "subsystem_median_days_180d": 0.0315,
+    "n_affected_versions": 0.0279,
+    "reporter_prev_issues": 0.0265,
+    "subsystem_fixed_180d": 0.0237,
+    "summary_len": 0.0187,
+    "subsystem_inflow_30d": 0.015,
+    "summary_words": 0.0133,
+    "created_hour": 0.0128,
+    "created_month": 0.0115,
+    "has_stacktrace": 0.009,
+    "project": 0.0062,
+    "has_code_block": 0.0035,
+    "n_subsystems": 0.0033,
+    "created_weekday": 0.0032
+  },
+  "perm_importance": {
+    "issue_type": 0.0364,
+    "reporter_fix_share": 0.0192,
+    "severity": 0.0163,
+    "subsystem_median_days_180d": 0.0116,
+    "subsystem_fixed_180d": 0.0069,
+    "n_affected_versions": 0.0067,
+    "main_subsystem": 0.0066,
+    "subsystem_inflow_30d": 0.0056,
+    "created_month": 0.0031,
+    "description_len": 0.0025,
+    "n_subsystems": 0.0007,
+    "summary_words": 0.0006,
+    "project": 0.0004,
+    "has_stacktrace": 0.0003,
+    "summary_len": -0.0,
+    "created_weekday": -0.0005,
+    "has_code_block": -0.0008,
+    "created_hour": -0.0026,
+    "reporter_prev_issues": -0.003
+  },
+  "local": {
+    "fast": {
+      "id": "KTIJ-30999",
+      "class": 0,
+      "proba": 0.6227248370733968,
+      "actual_days": 0.1300925925925926,
+      "base_value": -1.427483707841841,
+      "top": {
+        "reporter_fix_share": [
+          0.42262186224228837,
+          "0.8805970149253731"
+        ],
+        "description_len": [
+          0.24193305098407997,
+          "75.0"
+        ],
+        "severity": [
+          0.20023619167628345,
+          "Not set"
+        ],
+        "issue_type": [
+          0.1420185150879214,
+          "Bug"
+        ],
+        "main_subsystem": [
+          0.1352593794141017,
+          "Other"
+        ],
+        "subsystem_median_days_180d": [
+          0.07258558671215348,
+          "2.982662037037037"
+        ],
+        "reporter_prev_issues": [
+          0.05093238520613492,
+          "171.0"
+        ]
+      }
+    },
+    "long": {
+      "id": "KT-73199",
+      "class": 3,
+      "proba": 0.623904805261086,
+      "actual_days": 751.7721296296296,
+      "base_value": -1.4637594101619524,
+      "top": {
+        "issue_type": [
+          1.1095367283404898,
+          "Meta Issue"
+        ],
+        "main_subsystem": [
+          0.2467129909430389,
+          "Language Design"
+        ],
+        "description_len": [
+          0.06071268885455559,
+          "5022.0"
+        ],
+        "n_affected_versions": [
+          -0.03213778436969095,
+          "0.0"
+        ],
+        "reporter_fix_share": [
+          -0.027987267713340466,
+          "0.7073170731707317"
+        ],
+        "severity": [
+          -0.021288834526003116,
+          "Not set"
+        ],
+        "created_month": [
+          -0.019261445143932753,
+          "11.0"
+        ]
+      }
+    }
+  },
+  "params": {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "n_estimators": 67
+  },
+  "lightgbm_backlog": {
+    "accuracy": 0.34375606913963874,
+    "balanced_accuracy": 0.3457939069001298,
+    "macro_f1": 0.3446792240719574,
+    "within_one_class": 0.7174208584191105
+  },
+  "shap_lightgbm_backlog": {
+    "open_in_project": 0.1006,
+    "issue_type": 0.0934,
+    "main_subsystem": 0.0916,
+    "severity": 0.0828,
+    "reporter_fix_share": 0.0687,
+    "description_len": 0.0348,
+    "reporter_prev_issues": 0.0266,
+    "n_affected_versions": 0.0243,
+    "summary_len": 0.0215,
+    "subsystem_median_days_180d": 0.021,
+    "subsystem_fixed_180d": 0.0184,
+    "summary_words": 0.0121,
+    "subsystem_inflow_30d": 0.0118,
+    "has_stacktrace": 0.0103,
+    "created_hour": 0.01,
+    "open_in_subsystem": 0.0095,
+    "created_month": 0.0075,
+    "has_code_block": 0.0035,
+    "project": 0.0034,
+    "created_weekday": 0.0021,
+    "n_subsystems": 0.0018
+  },
+  "lightgbm_leak": {
+    "accuracy": 0.36919790250534085,
+    "balanced_accuracy": 0.37176193580368166,
+    "macro_f1": 0.35832420506501317,
+    "within_one_class": 0.7317925810837056
+  },
+  "shap_lightgbm_leak": {
+    "main_subsystem": 0.1046,
+    "leak_links": 0.082,
+    "leak_votes": 0.0813,
+    "severity": 0.0704,
+    "leak_comments": 0.0657,
+    "issue_type": 0.061,
+    "reporter_fix_share": 0.0503,
+    "subsystem_median_days_180d": 0.027,
+    "reporter_prev_issues": 0.025,
+    "description_len": 0.0221,
+    "subsystem_fixed_180d": 0.0173,
+    "n_affected_versions": 0.0165,
+    "summary_len": 0.0142,
+    "subsystem_inflow_30d": 0.0135,
+    "leak_has_assignee": 0.0133,
+    "summary_words": 0.0128,
+    "created_month": 0.0114,
+    "created_hour": 0.0068,
+    "project": 0.0061,
+    "has_stacktrace": 0.0042,
+    "has_code_block": 0.0016,
+    "created_weekday": 0.0015,
+    "n_subsystems": 0.0009
+  },
+  "backlog_check": {
+    "corr_with_time_train": 0.922,
+    "train_max": 4809,
+    "test_min": 3147,
+    "test_share_above_train_max": 0.663
+  },
+  "lgbm_minus_logreg_f1_ci95": [
+    -0.016,
+    0.008
+  ],
+  "class_counts": {
+    "train": [
+      3055,
+      2339,
+      2911,
+      2320
+    ],
+    "test": [
+      1543,
+      1220,
+      1475,
+      911
+    ]
+  }
+}

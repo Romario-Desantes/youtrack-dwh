@@ -1,0 +1,100 @@
+{
+  "categorical": [
+    "project",
+    "issue_type",
+    "severity",
+    "main_subsystem"
+  ],
+  "numeric": [
+    "n_subsystems",
+    "n_affected_versions",
+    "summary_len",
+    "summary_words",
+    "description_len",
+    "has_code_block",
+    "has_stacktrace",
+    "created_hour",
+    "created_weekday",
+    "created_month",
+    "reporter_prev_issues",
+    "subsystem_inflow_30d",
+    "reporter_fix_share",
+    "subsystem_median_days_180d",
+    "subsystem_fixed_180d"
+  ],
+  "levels": {
+    "project": [
+      "KT",
+      "KTIJ"
+    ],
+    "issue_type": [
+      "Bug",
+      "Feature",
+      "Meta Issue",
+      "Performance Problem",
+      "Problem",
+      "Task"
+    ],
+    "severity": [
+      "Critical",
+      "Major",
+      "Minor",
+      "Normal",
+      "Not set"
+    ],
+    "main_subsystem": [
+      "Analysis API",
+      "Analysis API. FIR",
+      "Backend. JS",
+      "Backend. JVM",
+      "Backend. Native",
+      "Docs & Examples",
+      "Frontend",
+      "Frontend. Checkers",
+      "Frontend. Control-flow analysis",
+      "Frontend. FIR tree",
+      "Frontend. FIR2IR",
+      "Frontend. Resolution and Inference",
+      "IDE",
+      "IDE. Code Insight",
+      "IDE. Completion",
+      "IDE. Configuration",
+      "IDE. Debugger",
+      "IDE. Decompiler, Indexing, Stubs",
+      "IDE. Gradle Integration",
+      "IDE. Highlighting",
+      "IDE. Inspections and Intentions",
+      "IDE. J2K",
+      "IDE. Light Classes",
+      "IDE. Misc",
+      "IDE. Multiplatform",
+      "IDE. Navigation",
+      "IDE. Script",
+      "IDE. Wizards",
+      "Java Descriptors and Signatures",
+      "Language Design",
+      "Libraries",
+      "Native",
+      "Tools. CLI",
+      "Tools. Compiler Plugins",
+      "Tools. Compiler plugins. Serialization",
+      "Tools. Gradle",
+      "Tools. Gradle. JS",
+      "Tools. Gradle. Multiplatform",
+      "Tools. Gradle. Native",
+      "Tools. Kapt",
+      "Other"
+    ]
+  },
+  "class_bounds": [
+    7,
+    30,
+    180
+  ],
+  "class_names": [
+    "до 7 днів",
+    "8-30 днів",
+    "31-180 днів",
+    "понад 180 днів"
+  ]
+}
