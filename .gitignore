@@ -1,0 +1,17 @@
+# дані й сховище не зберігаю в Git: їх відтворює конвеєр (python pipeline.py all)
+data/
+*.duckdb
+*.duckdb.wal
+*.log
+
+# MLflow: база запусків і артефакти моделей
+mlruns.db
+mlartifacts/
+mlruns/
+
+# службове
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
