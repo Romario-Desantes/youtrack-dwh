@@ -39,7 +39,9 @@ def extract(project, since=None):
     else:
         # since уже взято з запасом у добу (pipeline.py), тому частина задач
         # прийде повторно; дублікати прибирає шар silver
-        query = f"project: {project} updated: {since} .. Today sort by: updated asc"
+        # created потрібен і тут, інакше приходять змінені задачі, старші за START_DATE
+        query = (f"project: {project} created: {config.START_DATE} .. * "
+                 f"updated: {since} .. Today sort by: updated asc")
 
     batch = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     out = config.BRONZE_DIR / f"batch={batch}"
